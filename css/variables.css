@@ -1,0 +1,9 @@
+/* Paleta da Dra. Aline: azul-petróleo e branco das artes */
+:root {
+  --brand: #1d5f6b; --brand-strong: #184f59; --brand-deep: #123c44; --gold: #dcefee; --accent: #5fb3b0; --wine: #0a2226; --wine-deep: #06171a;
+  --bg-1: #f8fbfb; --bg-2: #edf5f5; --bg-3: #dbeaea; --bg-4: #184f59; --bg-5: #144249; --bg-6: #123c44; --bg-7: #0c2a2f;
+  --text: #17221f; --text-muted: #47585a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d4e6e6; --line: #deeaea;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
